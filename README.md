@@ -112,14 +112,6 @@ See [CITATION.cff](CITATION.cff). Cite the Dataverse DOI for the data and credit
 
 Code is [MIT licensed](LICENSE). Captions and metadata retain their owners’ rights; the code license does not grant rights to those materials. The [Dataverse DOI record](https://api.datacite.org/dois/10.7910/DVN/OAJJHI) specifies CC0 1.0 for the deposit. Consult the release for access conditions.
 
-## Adjacent Repositories
-
-- [notnews/lacc_to_csv](https://github.com/notnews/lacc_to_csv) — Los Angeles Closed-Caption Television News Archive Data to CSV
-- [notnews/fox_news_transcripts](https://github.com/notnews/fox_news_transcripts) — Fox News Transcripts 2003--2025
-- [notnews/cnn_transcripts](https://github.com/notnews/cnn_transcripts) — CNN Transcripts 2000--2025
-- [notnews/msnbc_transcripts](https://github.com/notnews/msnbc_transcripts) — MSNBC Transcripts: 2008--2022
-- [notnews/nbc_transcripts](https://github.com/notnews/nbc_transcripts) — NBC-hosted MSNBC transcripts 2008--2014
-
 <!-- adjacent:start -->
 
 ## 🔗 Adjacent Repositories
