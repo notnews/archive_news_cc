@@ -4,6 +4,7 @@ from datetime import date
 import pyarrow.parquet as pq
 
 from archive_news_cc import convert
+from archive_news_cc.parse import parse_metadata
 
 
 def test_jsonl_to_parquet_dedupes_sorts_and_types(tmp_path):
@@ -50,3 +51,20 @@ def test_jsonl_to_parquet_dedupes_sorts_and_types(tmp_path):
     assert "rows: 2" in text
     assert "empty captions: 1" in text
     assert "2026: 2" in text
+
+
+def test_access_metadata_survives_parquet(tmp_path):
+    key = "access-restricted-item"
+    metadata = [{key: "true"}, {key: "false"}, {}]
+    rows = [
+        convert.to_row(
+            {"identifier": str(i), **parse_metadata({"metadata": meta})},
+            "items.jsonl",
+        )
+        for i, meta in enumerate(metadata)
+    ]
+    out = tmp_path / "items.parquet"
+    convert.write_parquet(rows, out)
+    assert [
+        json.loads(row["extra_json"]) for row in pq.read_table(out).to_pylist()
+    ] == metadata

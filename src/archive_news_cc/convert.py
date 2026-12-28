@@ -53,6 +53,9 @@ def _aired(value: str | None) -> date | None:
 def to_row(record: dict[str, Any], source: str) -> dict[str, Any]:
     """Map one parsed record onto :data:`SCHEMA`."""
     text = record.get("text") or ""
+    extra = dict(record.get("extra", {}))
+    if (restriction := record.get("access_restricted_item")) is not None:
+        extra["access-restricted-item"] = restriction
     return {
         "identifier": record["identifier"],
         "title": record.get("title"),
@@ -66,7 +69,7 @@ def to_row(record: dict[str, Any], source: str) -> dict[str, Any]:
         "text": text,
         "wordcount": record.get("wordcount", len(text.split())),
         "caption_empty": bool(record.get("caption_empty", not text)),
-        "extra_json": json.dumps(record.get("extra", {}), ensure_ascii=False),
+        "extra_json": json.dumps(extra, ensure_ascii=False),
         "source": source,
     }
 
