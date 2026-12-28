@@ -31,7 +31,7 @@ New runs write one JSON record per item and `to-parquet` builds a typed file wit
 | `text` | string | caption snippets joined with a space |
 | `wordcount` | int32 | words in `text` |
 | `caption_empty` | bool | true when no caption text was extracted (see Coverage and known gaps) |
-| `extra_json` | string | every other metadata field, as JSON |
+| `extra_json` | string | other item metadata as JSON, including `access-restricted-item` when supplied |
 | `source` | string | input file the row came from |
 
 ## Coverage and known gaps
