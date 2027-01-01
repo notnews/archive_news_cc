@@ -116,11 +116,11 @@ Code is [MIT licensed](LICENSE). Captions and metadata retain their owners’ ri
 
 ## 🔗 Adjacent Repositories
 
-- [notnews/nbc_transcripts](https://github.com/notnews/nbc_transcripts) — NBC-hosted MSNBC transcripts 2008–2014
-- [notnews/fox_news_transcripts](https://github.com/notnews/fox_news_transcripts) — Fox News Transcripts 2003--2025
-- [notnews/msnbc_transcripts](https://github.com/notnews/msnbc_transcripts) — MSNBC Transcripts: 2008–2022
-- [notnews/vandy_tv_news_abstracts](https://github.com/notnews/vandy_tv_news_abstracts) — TV News Abstracts and Metadata from Vanderbilt TV News Archive
-- [notnews/cnn_transcripts](https://github.com/notnews/cnn_transcripts) — CNN Transcripts 2000--2025
+- [notnews/tv_transcripts_nbc](https://github.com/notnews/tv_transcripts_nbc) — NBC-hosted MSNBC transcripts 2008–2014
+- [notnews/tv_transcripts_msnbc](https://github.com/notnews/tv_transcripts_msnbc) — MSNBC Transcripts: 2008–2022
+- [notnews/tv_meta_vanderbilt](https://github.com/notnews/tv_meta_vanderbilt) — TV News Abstracts and Metadata from Vanderbilt TV News Archive
+- [notnews/tv_transcripts_fox](https://github.com/notnews/tv_transcripts_fox) — Fox News transcripts and captions, 2003–2022. Data on Zenodo; request access there.
+- [notnews/tv_transcripts_cnn](https://github.com/notnews/tv_transcripts_cnn) — CNN Transcripts 2000--2025
 
 _Powered by [Adjacent](https://github.com/gojiplus/adjacent)_
 
