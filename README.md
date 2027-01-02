@@ -56,7 +56,7 @@ An interrupted, unterminated final JSONL record is removed before resuming; comp
 
 ## Usage
 
-Python 3.12 or later and [uv](https://docs.astral.sh/uv/) are required. Run these commands from the repository root. Keep downloaded inputs and generated files under ignored `data/`.
+Python 3.14 or later and [uv](https://docs.astral.sh/uv/) are required. Run these commands from the repository root. Keep downloaded inputs and generated files under ignored `data/`.
 
 ### Install
 
